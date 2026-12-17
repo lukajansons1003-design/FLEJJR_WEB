@@ -1,5 +1,5 @@
 //passwords
-const pwords = ["aba123", "thereal1", "1023guy"]
+const pwords = ["aba123", "thereal1", "1023guy", "ruta", "julijs"]
 
 //login function
 function login()
