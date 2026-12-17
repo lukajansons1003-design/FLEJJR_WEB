@@ -1,22 +1,40 @@
 body
 {
-	background-color: #e8efff;
-	font-family: Arial;
+	background-color: #383838;
+	font-family: Impact;
 	display: flex;
 	justify-content: center;
-	align-items: center;
 }
 
 h1
 {
 	text-align: center;
+	font-weight: bold;
+	font-size: 25pt;
+}
+
+p
+{
+	text-align:center;
+	font-size: 18pt;
+}
+
+ul
+{
+	font-size: 18pt;
+}
+
+a
+{
+	color: #3b0f03;
+	font-size: 18pt;
 }
 
 button
 {
 	font-size: 200%;
 	background-color: white;
-	border: 2px solid #b5cbff;
+	border: 2px solid #858585;
 	border-radius: 5px;
 }
 
@@ -24,6 +42,15 @@ input
 {
 	font-size: 200%;
 	background-color: white;
-	border: 2px solid #b5cbff;
+	border: 2px solid #858585;
 	border-radius: 5px;
+}
+
+.main
+{
+	background-color: white;
+	border: 10px solid #292929;
+	border-radius: 10px;
+	width: 70%;
+	height: 100%;
 }
