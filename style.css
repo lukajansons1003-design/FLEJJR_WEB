@@ -127,3 +127,17 @@ button, input
 	color: blue;
 	font-weight: bold;
 }
+
+table
+{
+	border: 5px solid black;
+	padding: 15px;
+}
+
+td
+{
+	padding: 15px;
+	font-size: 18pt;
+	height: 100px;
+	width: 100px;
+}
