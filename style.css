@@ -130,14 +130,14 @@ button, input
 
 table
 {
-	border: 5px solid black;
 	padding: 15px;
 }
 
 td
 {
+	border: 5px solid black;
 	padding: 15px;
 	font-size: 18pt;
-	height: 100px;
-	width: 100px;
+	height: 200%;
+	width: 200%;
 }
